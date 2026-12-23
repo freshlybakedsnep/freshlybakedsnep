@@ -2,7 +2,7 @@
 
 <p>
   <img align="left" src="https://sectionhunk.moe/img/sigil/Rune10432.webp" width="100" height="100" alt="Profile avatar" >
-  <strong>BS Computer Science</strong> Undergraduate student at University of the Philippines Visayas <em>(ED: 07/2028)</em>.<br />
+  <strong>BS Computer Science</strong> Undergraduate at University of the Philippines Visayas <em>(ED: 07/2028)</em>.<br />
   I like games, fun stuff, and making games & fun stuff. 
 </p>
 
